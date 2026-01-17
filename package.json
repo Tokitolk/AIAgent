@@ -1,0 +1,34 @@
+{
+  "name": "browser-ai-agent",
+  "version": "1.0.0",
+  "description": "AI-агент для автономного управления браузером",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "ai",
+    "browser",
+    "automation",
+    "playwright",
+    "claude"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.0",
+    "openai": "^6.16.0",
+    "playwright": "^1.49.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
